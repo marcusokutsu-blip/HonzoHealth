@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="HonzoLab">
+  <rect width="32" height="32" rx="7" fill="#070B14"/>
+  <path fill="#49C8FF" d="M16 4.2c.4 0 7.3 7.9 7.3 13.3a7.3 7.3 0 0 1-14.6 0C8.7 12.1 15.6 4.2 16 4.2z"/>
+  <path fill="none" stroke="#070B14" stroke-width="2.15" stroke-linecap="round" d="M12.2 13.4c2.6 2 2.2 2.5 5 .8 2.2-1.3 2.6-.4 3.4 1.8"/>
+  <path fill="none" stroke="#D4B06A" stroke-width="1.45" stroke-linecap="round" d="M13.4 16.6c2.2 1.5 3 1.6 5.2.4"/>
+</svg>
