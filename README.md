@@ -49,3 +49,5 @@ Makami. HonzoLab is a field guide, not HonzoLab.AI the pharmacology engine. Do n
 ## License
 
 MIT. See [LICENSE](LICENSE). The medical disclaimer is not waived by the license. You may reuse the code. You may not present this catalog as medical advice.
+
+Author: Marcus Scott Okutsu · Independent researcher · Fresno, California
