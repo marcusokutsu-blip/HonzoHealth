@@ -30,7 +30,7 @@ function Home() {
           <p className="text-xs tracking-widest text-cyan">HOUSEHOLD FIELD GUIDE</p>
           <h1 className="font-display text-5xl leading-tight text-gold">What feels off?</h1>
           <p className="max-w-xl text-base leading-relaxed text-muted">
-            Name an ordinary discomfort. HonzoLab answers with teas, food, shakes, steams, and — where it is honest — tinctures that carry no dose. {HERBS.length} pantry entries, {REMEDIES.length} preparations, {TRADITIONS.length} traditions.
+            Name an ordinary discomfort. HonzoHealth answers with teas, food, shakes, steams, and — where it is honest — tinctures that carry no dose. {HERBS.length} pantry entries, {REMEDIES.length} preparations, {TRADITIONS.length} traditions.
           </p>
         </header>
         <SearchForm initial={q} form={form} />

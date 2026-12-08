@@ -3,7 +3,7 @@ import { AuthProvider } from "@/lib/auth/provider";
 import { PreviewHostBridge } from "@/components/preview-host-bridge";
 import appCss from "../styles.css?url";
 
-const APP_NAME = "HonzoLab";
+const APP_NAME = "HonzoHealth";
 
 export const Route = createRootRoute({
   head: () => ({
@@ -14,7 +14,7 @@ export const Route = createRootRoute({
       {
         name: "description",
         content:
-          "HonzoLab is a household field guide to teas, food, shakes, and undosed tinctures from published kitchen traditions. Not medicine.",
+          "HonzoHealth is a household field guide to teas, food, shakes, and undosed tinctures from published kitchen traditions. Not medicine.",
       },
       { name: "theme-color", content: "#070b14" },
     ],

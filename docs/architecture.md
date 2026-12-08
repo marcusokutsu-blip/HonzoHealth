@@ -1,6 +1,6 @@
 # Architecture
 
-HonzoLab is a static catalog with two front doors.
+HonzoHealth is a static catalog with two front doors.
 
 ```
 search text ── lookup.ts ── hit | miss | vague | held | urgent | redirect
@@ -45,7 +45,7 @@ grocery text + aim ── grocery.ts ── cart, shake, tea, food, tincture
 
 ## What is not in this repository
 
-The live app runs on TanStack Start with a host shell: auth gates, preview bridge, environment plugin, and deploy config. Those files are not HonzoLab. Routes here import `@/` paths that exist only in that host. This folder is the product library and its screens, documented so the catalog can be read without booting the host.
+The live app runs on TanStack Start with a host shell: auth gates, preview bridge, environment plugin, and deploy config. Those files are not HonzoHealth. Routes here import `@/` paths that exist only in that host. This folder is the product library and its screens, documented so the catalog can be read without booting the host.
 
 ## Design
 

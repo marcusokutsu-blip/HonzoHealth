@@ -35,7 +35,7 @@ function GroceriesPage() {
           <p className="text-xs tracking-widest text-cyan">GROCERY</p>
           <h1 className="font-display text-5xl leading-tight text-gold">What is already in the cart?</h1>
           <p className="max-w-xl leading-relaxed text-muted">
-            Paste a list. HonzoLab suggests what to add, then a shake, a tea, a plate, and a tincture line. For gout, diabetes, arthritis, and blood pressure the tincture line is a refusal.
+            Paste a list. HonzoHealth suggests what to add, then a shake, a tea, a plate, and a tincture line. For gout, diabetes, arthritis, and blood pressure the tincture line is a refusal.
           </p>
         </header>
         <form

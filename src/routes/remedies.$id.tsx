@@ -41,7 +41,7 @@ function RemedyPage() {
         <p className="leading-relaxed text-muted">{remedy.helps}</p>
         {remedy.form === "tincture" ? (
           <p className="rounded-2xl border border-gold bg-raise px-4 py-3 text-sm leading-relaxed text-fg">
-            This is an alcohol extract. HonzoLab does not publish a drop dose, a ratio, or a schedule. Pregnancy, children, liver disease, and anyone who does not drink alcohol should stay with the tea.
+            This is an alcohol extract. HonzoHealth does not publish a drop dose, a ratio, or a schedule. Pregnancy, children, liver disease, and anyone who does not drink alcohol should stay with the tea.
           </p>
         ) : null}
         <section>

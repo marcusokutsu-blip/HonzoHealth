@@ -259,7 +259,7 @@ export const CONCERNS: Concern[] = [
     blurb:
       "A shallow nick you have already washed. Plants come after soap and water, and only on skin that is not gaping.",
     notFor:
-      "Anything that will not stop bleeding, a deep or dirty wound, a puncture, a bite, or redness that spreads needs a clinician. HonzoLab does not replace wound care.",
+      "Anything that will not stop bleeding, a deep or dirty wound, a puncture, a bite, or redness that spreads needs a clinician. HonzoHealth does not replace wound care.",
   },
   {
     id: "overheated",

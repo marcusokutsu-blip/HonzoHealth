@@ -65,7 +65,7 @@ export const HERBS: Herb[] = [
     part: "Leaves",
     summary: "A strong culinary leaf used as a short gargle for a raw throat, then spat out.",
     compounds: [
-      { name: "Thujone", note: "In the essential oil. This is why HonzoLab keeps sage as a gargle, not a long tea." },
+      { name: "Thujone", note: "In the essential oil. This is why HonzoHealth keeps sage as a gargle, not a long tea." },
       { name: "Cineole", note: "Aromatic; you smell it more than you need to swallow it." },
     ],
     howItShowsUp: "A brief gargle. Culinary pinches in food are a different, smaller use.",
@@ -304,7 +304,7 @@ export const HERBS: Herb[] = [
     compounds: [
       { name: "Apigenin", note: "A flavonoid studied as one reason the tea feels gently settling. A cup is not a sedative pill." },
     ],
-    howItShowsUp: "Tea, or named as a tincture without a HonzoLab dose.",
+    howItShowsUp: "Tea, or named as a tincture without a HonzoHealth dose.",
     cautions: [
       "Aster-family allergy (ragweed, chrysanthemum).",
       "Do not mix with alcohol to force sleep.",
@@ -400,7 +400,7 @@ export const HERBS: Herb[] = [
     aka: ["canela", "true cinnamon"],
     traditions: ["latin", "unani", "ayurveda", "global"],
     part: "Bark, preferably Ceylon rather than cassia",
-    summary: "A warming bark tea and a flavor on oats. It is not a blood-sugar drug, and HonzoLab will not pretend it is.",
+    summary: "A warming bark tea and a flavor on oats. It is not a blood-sugar drug, and HonzoHealth will not pretend it is.",
     compounds: [
       { name: "Cinnamaldehyde", note: "The smell of the bark." },
       { name: "Coumarin", note: "Much higher in cassia than in Ceylon. Frequent cassia teaspoons are the issue, not one cup." },
@@ -494,7 +494,7 @@ export const HERBS: Herb[] = [
     summary: "The clear gel for dry skin. The yellow latex under the skin is a harsh laxative and is not used here.",
     compounds: [
       { name: "Polysaccharides", note: "In the inner gel, including acemannan." },
-      { name: "Aloin", note: "In the latex, not the gel. HonzoLab does not suggest internal aloe." },
+      { name: "Aloin", note: "In the latex, not the gel. HonzoHealth does not suggest internal aloe." },
     ],
     howItShowsUp: "Fillet the leaf, rinse the yellow sap away, and use the clear gel on skin. Or a plain commercial gel with no alcohol sting.",
     cautions: ["Do not eat the latex. Do not put gel into deep or infected wounds. Patch-test if your skin is reactive."],
@@ -664,7 +664,7 @@ export const HERBS: Herb[] = [
       { name: "Phenolics", note: "Higher in many extra-virgin oils; they fade with high heat and old bottles." },
     ],
     howItShowsUp: "On vegetables and beans. A tablespoon in a pan, not a supplement protocol.",
-    cautions: ["Calories are still calories. Drinking oil is not a HonzoLab suggestion."],
+    cautions: ["Calories are still calories. Drinking oil is not a HonzoHealth suggestion."],
   },
 ];
 

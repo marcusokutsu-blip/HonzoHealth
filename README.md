@@ -1,8 +1,8 @@
-# HonzoLab
+# HonzoHealth
 
 Makami household field guide. Teas, food, shakes, steams, and a few tinctures for ordinary discomfort. **Not a clinic, not a pharmacy, and not a substitute for emergency care or a prescription.**
 
-HonzoLab does not diagnose, treat, or dose disease. Arthritis, diabetes, gout, and blood pressure are sent to the grocery page as food beside clinical care. Tinctures are named without a drop count. Pregnancy, nursing, and infants are out of scope.
+HonzoHealth does not diagnose, treat, or dose disease. Arthritis, diabetes, gout, and blood pressure are sent to the grocery page as food beside clinical care. Tinctures are named without a drop count. Pregnancy, nursing, and infants are out of scope.
 
 | | |
 |---|---|
@@ -22,7 +22,7 @@ HonzoLab does not diagnose, treat, or dose disease. Arthritis, diabetes, gout, a
 
 **Discomfort.** A scratchy throat, a heavy meal, a restless evening, or the name of a plant. The answer is a kitchen preparation with the tradition it comes from, the compounds that explain the taste, and the limits.
 
-**Grocery.** Paste what is already in the cart. Pick an aim. HonzoLab suggests what to add, then a shake, a tea, a plate, and a tincture line. For joints, blood sugar, gout, and blood pressure that last line is a refusal.
+**Grocery.** Paste what is already in the cart. Pick an aim. HonzoHealth suggests what to add, then a shake, a tea, a plate, and a tincture line. For joints, blood sugar, gout, and blood pressure that last line is a refusal.
 
 ## Traditions in the library
 
@@ -40,11 +40,11 @@ src/components/honzo/  wordmark and page shell
 public/                favicon and share card
 ```
 
-These files are the HonzoLab product. They are written for a TanStack Start host (`@/` imports, router plugin). This repository does not include that host, `node_modules`, or deploy secrets. Drop `src/lib/honzo` into the app if you are patching the catalog. Read the docs if you only need the library.
+These files are the HonzoHealth product. They are written for a TanStack Start host (`@/` imports, router plugin). This repository does not include that host, `node_modules`, or deploy secrets. Drop `src/lib/honzo` into the app if you are patching the catalog. Read the docs if you only need the library.
 
 ## Credit
 
-Makami. HonzoLab is a field guide, not HonzoLab.AI the pharmacology engine. Do not treat the two as the same system.
+Makami. HonzoHealth is a field guide, not HonzoLab.AI the pharmacology engine. Do not treat the two as the same system.
 
 ## License
 

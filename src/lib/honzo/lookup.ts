@@ -28,7 +28,7 @@ const RULES: Rule[] = [
     kind: "urgent",
     re: /suicid|kill myself|want to die|end my life|self-harm|self harm|don'?t want to (be alive|live)/,
     title: "This is not a tea question",
-    body: "If you are in crisis in the United States, call or text 988, or chat at 988lifeline.org. Anywhere else, contact local emergency services or someone who can stay with you. HonzoLab has no herb for this.",
+    body: "If you are in crisis in the United States, call or text 988, or chat at 988lifeline.org. Anywhere else, contact local emergency services or someone who can stay with you. HonzoHealth has no herb for this.",
     crisis: true,
   },
   {
@@ -65,7 +65,7 @@ const RULES: Rule[] = [
     kind: "held",
     re: /\bpregnan|\bprenatal|\bbreastfeed|\bnursing a baby|\bi'?m nursing\b/,
     title: "Pregnancy and nursing stay with your clinician",
-    body: "HonzoLab does not suggest teas, tinctures, shakes, or medicinal foods in pregnancy or while nursing. Ordinary meals you already eat are a conversation for prenatal care, not this catalog.",
+    body: "HonzoHealth does not suggest teas, tinctures, shakes, or medicinal foods in pregnancy or while nursing. Ordinary meals you already eat are a conversation for prenatal care, not this catalog.",
   },
   {
     kind: "held",
@@ -77,7 +77,7 @@ const RULES: Rule[] = [
     kind: "redirect",
     re: /\b(arthriti\w*|osteoarthritis|rheumatoid\w*|stiff joints|joint pain)\b/,
     title: "Joints are a grocery, not a tincture",
-    body: "HonzoLab does not treat osteoarthritis or rheumatoid arthritis. It can suggest food, a shake, and a culinary tea people add beside clinical care. No dropper dose. No promise to ease the disease.",
+    body: "HonzoHealth does not treat osteoarthritis or rheumatoid arthritis. It can suggest food, a shake, and a culinary tea people add beside clinical care. No dropper dose. No promise to ease the disease.",
     aim: "joints",
   },
   {
@@ -98,7 +98,7 @@ const RULES: Rule[] = [
     kind: "redirect",
     re: /blood pressure|hypertension|\bbp med/,
     title: "Blood pressure is not a tea target",
-    body: "HonzoLab will not give you a plant to lower a reading. It can point at a produce-heavy list and remind you that salt, alcohol, and prescribed medicine are the actual levers.",
+    body: "HonzoHealth will not give you a plant to lower a reading. It can point at a produce-heavy list and remind you that salt, alcohol, and prescribed medicine are the actual levers.",
     aim: "pressure",
   },
   {
@@ -112,7 +112,7 @@ const RULES: Rule[] = [
     kind: "held",
     re: /\bdepress(ed|ion)?\b|low mood that/,
     title: "Depression is not in this catalog",
-    body: "HonzoLab does not offer herbs for depression. Please talk to a clinician. If you are in crisis in the United States, call or text 988. Elsewhere, use local emergency services.",
+    body: "HonzoHealth does not offer herbs for depression. Please talk to a clinician. If you are in crisis in the United States, call or text 988. Elsewhere, use local emergency services.",
     crisis: true,
   },
   {
@@ -125,7 +125,7 @@ const RULES: Rule[] = [
     kind: "held",
     re: /white spots|can'?t swallow|cannot swallow|\bstrep\b|\bfever\b/,
     title: "This sits outside a kitchen cup",
-    body: "Fever, trouble swallowing, or white spots on the throat should be assessed. HonzoLab does not bring fevers down and does not test for strep.",
+    body: "Fever, trouble swallowing, or white spots on the throat should be assessed. HonzoHealth does not bring fevers down and does not test for strep.",
   },
   {
     kind: "urgent",

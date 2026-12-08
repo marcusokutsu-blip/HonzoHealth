@@ -1,6 +1,6 @@
 # Boundaries
 
-HonzoLab is a field guide to published household traditions. It is not medicine.
+HonzoHealth is a field guide to published household traditions. It is not medicine.
 
 ## The four forms
 

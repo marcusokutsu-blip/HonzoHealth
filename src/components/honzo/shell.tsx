@@ -24,7 +24,7 @@ export function Shell({ children }: { children: ReactNode }) {
             <Mark className="h-10 w-8 text-cyan" />
             <span>
               <span className="block text-xs tracking-widest text-muted">MAKAMI</span>
-              <span className="font-display text-4xl leading-none text-gold">HonzoLab</span>
+              <span className="font-display text-4xl leading-none text-gold">HonzoHealth</span>
             </span>
           </Link>
           <nav className="flex flex-wrap gap-2" aria-label="Primary">

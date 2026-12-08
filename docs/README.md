@@ -1,4 +1,4 @@
-# HonzoLab docs
+# HonzoHealth docs
 
 - [Boundaries](boundaries.md) — forms, conditions, who it is not for, what was left out
 - [Catalog](catalog.md) — discomforts, preparations, pantry, how to add an entry

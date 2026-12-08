@@ -662,7 +662,7 @@ export const REMEDIES: Remedy[] = [
     ],
     badges: ["Food first", "Not a laxative tea"],
     cautions: ["Prune juice is a concentrated sugar. A small glass.", "Do not add senna, cascara, or 'detox teas.' They are not in this catalog."],
-    note: "Ordinary dietetic advice that predates the herb aisle. HonzoLab keeps stimulant laxatives out.",
+    note: "Ordinary dietetic advice that predates the herb aisle. HonzoHealth keeps stimulant laxatives out.",
   },
   {
     id: "dandelion-cup",
@@ -788,7 +788,7 @@ export const REMEDIES: Remedy[] = [
     form: "tincture",
     concerns: ["queasy", "bloating"],
     minutes: "Weeks to make, seconds to misuse",
-    summary: "Ginger held in alcohol. Named here so you know what it is. HonzoLab does not tell you how many drops.",
+    summary: "Ginger held in alcohol. Named here so you know what it is. HonzoHealth does not tell you how many drops.",
     helps: "A concentrated bitter-pungent ginger. People keep it for a turning stomach when tea is inconvenient. Concentration and alcohol change the risk compared with a cup of tea.",
     herbs: [{ id: "ginger", role: "Rhizome in alcohol", amount: "Whatever the bottle's maker measured — not a guess" }],
     steps: [
@@ -800,7 +800,7 @@ export const REMEDIES: Remedy[] = [
     cautions: [
       "Alcohol extracts are not for pregnancy, children, liver disease, or people who do not drink.",
       "Stronger than tea, so reflux and blood-thinner cautions matter more, not less.",
-      "HonzoLab will not publish a drop count.",
+      "HonzoHealth will not publish a drop count.",
     ],
     note: "A pharmacy and folk-apothecary form of the same root as the tea. The form is the point of this entry: it is optional, adult, and unlabeled by us on purpose.",
   },
@@ -821,7 +821,7 @@ export const REMEDIES: Remedy[] = [
     ],
     badges: ["Alcohol", "No drop dose in this app"],
     cautions: ["Aster allergy still applies.", "Not with other sedatives to force sleep.", "Not in pregnancy or for children."],
-    note: "European apothecary form. HonzoLab names it and then refuses to dose it.",
+    note: "European apothecary form. HonzoHealth names it and then refuses to dose it.",
   },
   {
     id: "lemon-balm-tincture",

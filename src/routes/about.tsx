@@ -12,10 +12,10 @@ function AboutPage() {
       <article className="flex flex-col gap-6">
         <header>
           <p className="text-xs tracking-widest text-cyan">BOUNDARIES</p>
-          <h1 className="font-display text-5xl text-gold">What HonzoLab will not do</h1>
+          <h1 className="font-display text-5xl text-gold">What HonzoHealth will not do</h1>
         </header>
         <p className="leading-relaxed text-fg">
-          HonzoLab is a field guide to published household traditions: teas, food, shakes, steams, gargles, baths, and a few tinctures. It is not a clinic, not a pharmacist, and not a substitute for emergency care or a prescription.
+          HonzoHealth is a field guide to published household traditions: teas, food, shakes, steams, gargles, baths, and a few tinctures. It is not a clinic, not a pharmacist, and not a substitute for emergency care or a prescription.
         </p>
         <section className="flex flex-col gap-3">
           <h2 className="font-display text-3xl text-gold">The four forms</h2>
@@ -49,7 +49,7 @@ function AboutPage() {
         <section className="flex flex-col gap-4">
           <h2 className="font-display text-3xl text-gold">Traditions in the library</h2>
           <p className="leading-relaxed text-muted">
-            Family-held, ceremonial, and practitioner formulas stay with the people who keep them. HonzoLab only carries preparations that are already widely published as food and home kitchen practice.
+            Family-held, ceremonial, and practitioner formulas stay with the people who keep them. HonzoHealth only carries preparations that are already widely published as food and home kitchen practice.
           </p>
           {TRADITIONS.map((tradition) => (
             <div key={tradition.id} className="rounded-2xl border border-line bg-surface p-4">

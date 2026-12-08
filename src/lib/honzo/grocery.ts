@@ -164,7 +164,7 @@ function piecesFor(aim: AimId, tags: Set<string>): BasketPiece[] {
       {
         form: "tincture",
         title: "No tincture for balance",
-        body: "A rounded cart does not need an alcohol extract. Tinctures in HonzoLab are optional adult forms of a few household herbs, and they are never the way you 'complete' nutrition.",
+        body: "A rounded cart does not need an alcohol extract. Tinctures in HonzoHealth are optional adult forms of a few household herbs, and they are never the way you 'complete' nutrition.",
         steps: ["Skip the dropper.", "If you still want that form, look up ginger or chamomile under Discomfort and read the warnings."],
         boundary: "Tinctures are not food and not a multivitamin.",
       },
@@ -209,7 +209,7 @@ function piecesFor(aim: AimId, tags: Set<string>): BasketPiece[] {
       {
         form: "tincture",
         title: "No joint tincture",
-        body: "HonzoLab will not suggest a turmeric, frankincense, or devil's-claw tincture for arthritis. Concentrates are where interactions and false hope live.",
+        body: "HonzoHealth will not suggest a turmeric, frankincense, or devil's-claw tincture for arthritis. Concentrates are where interactions and false hope live.",
         steps: ["Stay with the plate and the cup.", "Ask a clinician before any anti-inflammatory supplement."],
         boundary: "No drop dose for joint disease.",
       },
@@ -256,7 +256,7 @@ function piecesFor(aim: AimId, tags: Set<string>): BasketPiece[] {
       {
         form: "tincture",
         title: "No glucose tincture",
-        body: "Bitter melon, berberine, and 'blood sugar drops' are not in HonzoLab. They interact with real diabetes drugs and they are not kitchen practice.",
+        body: "Bitter melon, berberine, and 'blood sugar drops' are not in HonzoHealth. They interact with real diabetes drugs and they are not kitchen practice.",
         steps: ["Do not add an extract because the shake felt too ordinary."],
         boundary: "If your readings change, call the clinician who manages them — do not self-adjust medicine from a grocery note.",
       },
@@ -386,7 +386,7 @@ function piecesFor(aim: AimId, tags: Set<string>): BasketPiece[] {
       {
         form: "tincture",
         title: "Ginger tincture, only if you already understand it",
-        body: "An alcohol extract of ginger exists. HonzoLab still will not give you drops. The tea is the default. Read the ginger tincture card before you buy a bottle.",
+        body: "An alcohol extract of ginger exists. HonzoHealth still will not give you drops. The tea is the default. Read the ginger tincture card before you buy a bottle.",
         steps: ["No alcohol form in pregnancy, for children, with liver disease, or if you do not drink.", "Follow a label if you already own one."],
         boundary: "No invented drop dose.",
       },
@@ -428,7 +428,7 @@ function piecesFor(aim: AimId, tags: Set<string>): BasketPiece[] {
         title: "Tincture only as a labeled last form",
         body: "Chamomile and lemon balm tinctures are in the herb pages without doses. Do not add valerian, kava, or melatonin because the evening felt unfinished.",
         steps: ["No alcohol plus sedatives.", "Crisis, panic, or depression does not belong on this aim."],
-        boundary: "HonzoLab does not dose calming extracts.",
+        boundary: "HonzoHealth does not dose calming extracts.",
       },
     ];
   }

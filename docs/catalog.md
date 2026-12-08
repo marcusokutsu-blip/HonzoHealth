@@ -79,7 +79,7 @@ Tincture steps tell an adult to follow a commercial label or an herbalist. They 
 
 ## Pantry
 
-Thirty-nine entries in [`herbs.ts`](../src/lib/honzo/herbs.ts). Plants and a few staple foods. Each entry has a Latin name, aliases, traditions, the part used, a short summary, the compounds worth knowing, how HonzoLab uses it, and cautions.
+Thirty-nine entries in [`herbs.ts`](../src/lib/honzo/herbs.ts). Plants and a few staple foods. Each entry has a Latin name, aliases, traditions, the part used, a short summary, the compounds worth knowing, how HonzoHealth uses it, and cautions.
 
 Ginger, lemon, honey, garden sage, marshmallow root, chrysanthemum, scallion, thyme, tulsi, nettle leaf, spearmint, peppermint, cumin, coriander seed, fennel seed, green cardamom, ajwain, chamomile, lemon balm, linden, rosemary, mullein, turmeric, Ceylon cinnamon, rose water, dandelion root, oat, calendula, aloe gel, hibiscus, lemongrass, garlic, blueberry, tart cherry, yogurt, lentil, spinach, salmon, olive oil.
 
