@@ -55,7 +55,7 @@ export function Shell({ children }: { children: ReactNode }) {
 export function Disclaimer() {
   return (
     <p className="border border-line bg-raise px-4 py-3 text-sm leading-relaxed text-muted">
-      <span className="text-gold">Kitchen traditions, not medicine.</span> Teas, food, shakes, steams, and tinctures here are household ideas for ordinary discomfort. They do not diagnose or treat. Tinctures are named without doses. Emergencies, pregnancy, and infants are out of scope.
+      <span className="text-gold">Kitchen traditions, reigned in.</span> Teas, food, care, and undosed tinctures for ordinary discomfort. Pattern words are not a diagnosis. Emergencies, pregnancy, and infants are out of scope.
     </p>
   );
 }

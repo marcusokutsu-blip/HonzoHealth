@@ -1,34 +1,42 @@
 # HonzoHealth
 
-Makami household field guide. Teas, food, shakes, steams, and a few tinctures for ordinary discomfort. **Not a clinic, not a pharmacy, and not a substitute for emergency care or a prescription.**
+Makami household field guide. Food-therapy patterns — wind-cold, dryness, damp, heat on the skin — kept inside first aid and kitchen scale. **Not a clinic, not a TCM prescription, and not a substitute for emergency care.**
 
-HonzoHealth does not diagnose, treat, or dose disease. Arthritis, diabetes, gout, and blood pressure are sent to the grocery page as food beside clinical care. Tinctures are named without a drop count. Pregnancy, nursing, and infants are out of scope.
+HonzoHealth does not diagnose, treat, or dose disease. Arthritis, diabetes, gout, and blood pressure go to the grocery page as food beside clinical care. Fever, urinary burning, cancer, COVID, detoxes, and vinegar shots for weight stop the catalog. Tinctures are named without a drop count. Pregnancy, nursing, and infants are out of scope. Nothing in the library goes in the ear canal or the eye.
 
 | | |
 |---|---|
-| Catalog | 39 pantry entries, 41 preparations, 16 discomforts, 8 traditions |
-| Forms | Tea, food, shake, cooler, steam, gargle, bath, compress, tincture |
+| Catalog | 59 pantry entries, 110 preparations, 48 discomforts, 8 traditions |
+| Forms | Tea, food, shake, cooler, steam, gargle, bath, compress, care, undosed tincture |
 | Storage | None. Lists and searches are not saved to an account |
 | License | MIT |
 
 ## Start here
 
 - [What it will not do](docs/boundaries.md)
-- [Catalog: discomforts, herbs, preparations](docs/catalog.md)
+- [Catalog](docs/catalog.md)
 - [Grocery lists](docs/grocery.md)
 - [How the code is laid out](docs/architecture.md)
 
 ## What you can ask it
 
-**Discomfort.** A scratchy throat, a heavy meal, a restless evening, or the name of a plant. The answer is a kitchen preparation with the tradition it comes from, the compounds that explain the taste, and the limits.
+**Discomfort.** A scratchy throat, a twisted ankle, a cold sore, a heavy morning after alcohol. The answer is a preparation or a care step, the tradition or the first-aid source, and the limit.
 
-**Grocery.** Paste what is already in the cart. Pick an aim. HonzoHealth suggests what to add, then a shake, a tea, a plate, and a tincture line. For joints, blood sugar, gout, and blood pressure that last line is a refusal.
+**Grocery.** Paste what is already in the cart. Pick an aim. For joints, blood sugar, gout, and blood pressure the tincture line is a refusal.
 
-## Traditions in the library
+## Patterns, reigned in
 
-East Asian kitchen, Ayurvedic kitchen, Unani household, European folk kitchen, Latin American household, African and diasporic kitchen, Southeast Asian kitchen, and a shared pantry for foods that are not owned by one tradition.
+A pattern is a label for the cup, not a diagnosis.
 
-Family-held, ceremonial, and practitioner formulas stay with the people who keep them. This library only carries preparations that are already widely published as food and home kitchen practice.
+| Word | What it is allowed to mean |
+|---|---|
+| Wind-cold | An early stuffy nose, no fever |
+| Dryness | A raw throat, a dry cough, cracked skin |
+| Damp or food stagnation | A heavy or gassy meal |
+| Heat on the skin | Sunburn, a bite, a small kitchen burn after cool water |
+| Evening quiet | A wired night, not a sleep disorder |
+
+P6 wrist pressure for nausea stays, because trials exist. Ear candles, oil in the ear, eye drops from the kitchen, oral arnica, and swallowed tea tree do not.
 
 ## Repository layout
 
@@ -40,14 +48,12 @@ src/components/honzo/  wordmark and page shell
 public/                favicon and share card
 ```
 
-These files are the HonzoHealth product. They are written for a TanStack Start host (`@/` imports, router plugin). This repository does not include that host, `node_modules`, or deploy secrets. Drop `src/lib/honzo` into the app if you are patching the catalog. Read the docs if you only need the library.
+These files are the product library. They are written for a TanStack Start host. This repository does not include that host, `node_modules`, or deploy secrets.
 
 ## Credit
 
-Makami. HonzoHealth is a field guide, not HonzoLab.AI the pharmacology engine. Do not treat the two as the same system.
+Makami. HonzoHealth is the household guide. It is not a pharmacology engine and it does not write TCM formulas.
 
 ## License
 
-MIT. See [LICENSE](LICENSE). The medical disclaimer is not waived by the license. You may reuse the code. You may not present this catalog as medical advice.
-
-Author: Marcus Scott Okutsu · Independent researcher · Fresno, California
+MIT. See [LICENSE](LICENSE). The medical limit is not waived by the license.

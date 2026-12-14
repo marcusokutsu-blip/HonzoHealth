@@ -2,6 +2,12 @@
 
 Source of truth: [`src/lib/honzo`](../src/lib/honzo). If this page and the TypeScript disagree, the TypeScript wins.
 
+The library now holds **48 discomforts** and **110 preparations**. The table further down is the original core. The expansion — salt gargle, oral rehydration, cool running water, P6 wrist pressure, tick removal, diluted tea tree, and the refusals — lives in [`remedies-more.ts`](../src/lib/honzo/remedies-more.ts) and [`herbs-more.ts`](../src/lib/honzo/herbs-more.ts).
+
+New discomforts include loose stool, hiccups, the morning after alcohol, canker sores, toothache until the dentist, stale breath, chapped lips, sunburn, a small kitchen burn, insect bites, cold sores, styes, tired eyes, ear discomfort from the outside only, nosebleed, bruises, mild twists, ordinary low back, stiff neck, muscle cramps, hemorrhoid comfort, athlete's foot, flaky scalp, spotty skin, cracked heels, poison ivy, tired feet, simple snoring, premenstrual bloating, post-nasal drip, thirst, and a thrown-off clock.
+
+Each new preparation carries a pattern line. That line is a sorting habit. It is not a diagnosis.
+
 ## Discomforts
 
 Sixteen ordinary discomforts. Each one carries a “not for” line so a kitchen cup is not stretched into a diagnosis.

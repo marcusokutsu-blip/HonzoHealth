@@ -24,9 +24,10 @@ export type PrepForm =
   | "steam"
   | "gargle"
   | "bath"
-  | "compress";
+  | "compress"
+  | "care";
 
-export type FormFilter = "all" | "tea" | "food" | "shake" | "tincture" | "topical";
+export type FormFilter = "all" | "tea" | "food" | "shake" | "tincture" | "topical" | "care";
 
 export type Compound = {
   name: string;
@@ -60,6 +61,7 @@ export type Remedy = {
   form: PrepForm;
   concerns: string[];
   minutes: string;
+  pattern?: string;
   summary: string;
   helps: string;
   herbs: RemedyHerb[];
@@ -69,9 +71,12 @@ export type Remedy = {
   note: string;
 };
 
+export type ConcernGroup = "breath" | "belly" | "ache" | "skin" | "rest" | "mouth" | "everyday";
+
 export type Concern = {
   id: string;
   name: string;
+  group: ConcernGroup;
   aliases: string[];
   blurb: string;
   notFor: string;

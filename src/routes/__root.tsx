@@ -14,7 +14,7 @@ export const Route = createRootRoute({
       {
         name: "description",
         content:
-          "HonzoHealth is a household field guide to teas, food, shakes, and undosed tinctures from published kitchen traditions. Not medicine.",
+          "HonzoHealth is a household field guide: food-therapy patterns kept inside first aid and kitchen scale. Not medicine.",
       },
       { name: "theme-color", content: "#070b14" },
     ],

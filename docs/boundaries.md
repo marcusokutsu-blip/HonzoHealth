@@ -1,47 +1,35 @@
 # Boundaries
 
-HonzoHealth is a field guide to published household traditions. It is not medicine.
+HonzoHealth is a field guide. Pattern language is borrowed from food therapy and then cut down to what a kitchen, a first-aid sheet, or a modest trial can carry. It is not medicine and it is not a TCM prescription.
 
-## The four forms
+## What a pattern may mean
 
-**Tea and cool drinks.** Cup scale. Steep, strain, stop.
+- **Wind-cold.** Early stuffy nose, no fever. Broth, saline, steam.
+- **Dryness.** Raw throat, dry cough, cracked lips. Honey if you are over one, salt gargle, plain fat on skin.
+- **Damp or food stagnation.** Heavy meal, gas, loose stool. Walk, smaller dinner, rice and fluid. Not a cleanse.
+- **Heat on the skin.** Sunburn, bite, small scald. Cool water first. Plants after, if at all.
+- **Evening quiet.** A wired night. Light, a longer exhale, a garden tea. Not a sedative and not for panic.
 
-**Food.** Broth, oats, spice in a meal. If it only works as a capsule, it is not here.
+If the search is fever, chest pain, trouble breathing, urinary burning, cancer, COVID, a detox, or a weight-loss shot, there is no pattern. The page stops.
 
-**Shakes.** Yogurt, fruit, oats, a spice. Unsweetened when blood sugar is the reason the grocery page is open.
+## The forms
 
-**Tinctures.** Alcohol extracts of ginger, chamomile, or lemon balm are named so the form is not mysterious. There is no drop count, no ratio, and no schedule. Disease aims — joints, glucose, gout, blood pressure — get an explicit refusal instead of a bottle.
+**Tea and cool drinks.** Cup scale.
 
-Steam, gargle, bath, and compress sit with the topical group. Sage is a gargle you spit. Rosemary oil is not swallowed. Aloe latex is not a laxative in this catalog.
+**Food and shakes.** Broth, fruit, oats, a lassi.
 
-## Conditions
+**Care.** The therapies that often matter more than a herb: cool running water for 20 minutes, salt water, voice rest, a warm pack, side-sleeping, P6 pressure for nausea, tweezers for a tick.
 
-Searching arthritis, diabetes, gout, or blood pressure does not return a remedy. It explains the limit and opens the grocery page.
-
-| Search | Grocery aim | What you will not get |
-|---|---|---|
-| Arthritis, stiff joints | Stiff joints | A turmeric, frankincense, or devil's-claw tincture |
-| Diabetes, blood sugar, A1C | Blood sugar | Cinnamon capsules, berberine, bitter-melon drops |
-| Gout, uric acid | Gout | Celery-seed or nettle extracts as uric-acid drugs |
-| Blood pressure | Blood pressure | Hawthorn, olive-leaf, or licorice |
-
-Cherries are not a uric-acid drug. Cinnamon is not a glucose drug. Turmeric in a shake is a spice. Hibiscus can affect a blood-pressure reading enough to mention to a clinician, and not enough to use as a dose. Nothing here lowers a medication, replaces insulin, or reverses a disease.
-
-Sugary drinks and beer are flagged on a gout list. They are not banned by the software.
-
-## Who it is not for
-
-- Pregnancy, nursing, infants, and toddlers. Honey is unsafe under one year.
-- Chest pain, trouble breathing, stroke signs, bleeding, seizure, overdose, poisoning, unconsciousness.
-- Suicidal crisis. In the United States the app points to 988 and [988lifeline.org](https://988lifeline.org).
-- Panic disorder, depression, asthma, fever, and strep-like throat signs. Those stop the catalog instead of offering a stronger tea.
+**Tinctures.** Ginger, chamomile, and lemon balm are named without a drop count. Joints, glucose, gout, and blood pressure get a refusal instead of a bottle.
 
 ## Left out on purpose
 
-Stimulant laxatives (senna, cascara), detox teas, essential oils to swallow, raw elderberry, licorice root, kava, valerian, propolis tincture, oregano oil, and concentrated “blood sugar drops.”
+Swallowed essential oils, tea tree as a drink, ear candles, anything in the ear canal, anything in the eye, oral arnica, baking-soda drinks for heartburn, apple-cider-vinegar shots, senna and cascara, raw elderberry, licorice root, comfrey, valerian, douches, and cranberry as a treatment for a burning infection.
 
-A vague query such as “pain” or “sick” asks for a more specific discomfort. It does not guess a disease.
+## Who it is not for
+
+Pregnancy, nursing, infants, and toddlers. Honey is unsafe under one year. Suicidal crisis: in the United States, call or text 988.
 
 ## Privacy
 
-The catalog ships with the app. Symptom words may sit in the page address so Back works. Grocery text stays in the page and is not written to an account or a server log by this library. Do not add analytics that store those strings.
+The catalog ships with the app. Do not add analytics that store symptom strings.

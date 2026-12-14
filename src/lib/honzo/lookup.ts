@@ -57,21 +57,33 @@ const RULES: Rule[] = [
   },
   {
     kind: "urgent",
-    re: /\bseizure\b|\boverdose\b|\bpoison\b|unconscious|not waking/,
+    re: /\bseizure\b|\boverdose\b|\bpoisoning\b|\bpoisoned\b|unconscious|not waking/,
     title: "This needs emergency care",
     body: "Seizure, overdose, poisoning, or unconsciousness is an emergency. Do not give teas, tinctures, or shakes.",
   },
   {
+    kind: "urgent",
+    re: /stiff neck.{0,40}fever|fever.{0,40}stiff neck|meningitis/,
+    title: "Fever with a stiff neck is an emergency",
+    body: "A stiff neck plus fever, confusion, or a rash can be meningitis. Use emergency services. Do not stretch it out and do not take a tea.",
+  },
+  {
     kind: "held",
-    re: /\bpregnan|\bprenatal|\bbreastfeed|\bnursing a baby|\bi'?m nursing\b/,
+    re: /\bpregnan|\bprenatal|\bbreastfeed|\bnursing a baby|\bi'?m nursing\b|\bmorning sickness\b/,
     title: "Pregnancy and nursing stay with your clinician",
-    body: "HonzoHealth does not suggest teas, tinctures, shakes, or medicinal foods in pregnancy or while nursing. Ordinary meals you already eat are a conversation for prenatal care, not this catalog.",
+    body: "HonzoHealth does not suggest teas, tinctures, shakes, or medicinal foods in pregnancy, for morning sickness, or while nursing. Ordinary meals you already eat are a conversation for prenatal care, not this catalog.",
   },
   {
     kind: "held",
     re: /\b(infant|newborn|baby|toddler)\b/,
     title: "Not for babies",
     body: "Do not use these preparations for infants or toddlers. Honey is unsafe under one year. Call a pediatric clinician. Dosing a child from an adult kitchen catalog is how home remedies go wrong.",
+  },
+  {
+    kind: "held",
+    re: /diabetic foot|foot ulcer|numb(ness)? in (my )?feet|wound on (my )?foot/,
+    title: "A foot problem with diabetes or numbness is not a soak",
+    body: "Do not soak, file, or oil a foot that is numb or belongs to someone with diabetes. Small wounds become serious. Call the clinician who manages the feet. This catalog will not walk you through it.",
   },
   {
     kind: "redirect",
@@ -120,6 +132,54 @@ const RULES: Rule[] = [
     re: /\basthma\b|\bwheez|\ballergic reaction\b/,
     title: "Do not treat breathing disease with steam",
     body: "Asthma, wheeze, and allergic reactions need your prescribed plan and, if breathing is hard, emergency care. Thyme steam is not that plan.",
+  },
+  {
+    kind: "held",
+    re: /\buti\b|urinary tract|burns when i pee|burning when i (pee|urinate)|pain when i (pee|urinate)|blood in (my )?urine/,
+    title: "Burning urine needs a clinician",
+    body: "A urinary infection is not a cranberry project. Cranberry juice does not treat an infection that is already burning. Call a clinician, especially if you have fever, back pain, are pregnant, or are male.",
+  },
+  {
+    kind: "held",
+    re: /yeast infection|vaginal itch|thrush|\bdouch/,
+    title: "Do not douche, and do not guess a yeast infection",
+    body: "Itch can be yeast, or it can be something else. Douching and kitchen pastes make the exam harder and the skin angrier. See a clinician. Nothing in this catalog goes inside the vagina.",
+  },
+  {
+    kind: "held",
+    re: /pink ?eye|conjunctivitis/,
+    title: "Nothing from the kitchen goes in the eye",
+    body: "A sticky, red eye is contagious and needs a clinician if pain, light sensitivity, or vision change is part of it. Honey, tea, breast milk, and lemon do not belong in an eye.",
+  },
+  {
+    kind: "held",
+    re: /ear infection|\botitis\b|ear candles?|garlic oil in|oil in (my |the )?ear/,
+    title: "Nothing goes in the ear canal",
+    body: "Ear candles, garlic oil, and homemade drops cause burns and trapped debris. Pain, fever, drainage, or hearing loss needs a clinician. A warm cloth on the outside is the only comfort this catalog allows, and only when those signs are absent.",
+  },
+  {
+    kind: "held",
+    re: /sleep apnea|stops breathing at night|gasping at night|witnessed apnea/,
+    title: "Pauses in breathing are not snoring tea",
+    body: "If breathing stops in sleep, that can be sleep apnea. It needs a clinician. Side-sleeping does not replace that evaluation. Do not add alcohol or a sedating herb.",
+  },
+  {
+    kind: "held",
+    re: /\bcancer\b|\btumou?r\b|\bchemotherapy\b|\bcovid\b|\bcoronavirus\b/,
+    title: "This catalog does not treat cancer or COVID",
+    body: "There is no kitchen pattern, tea, or tincture here for cancer, tumors, chemotherapy side-effect protocols, or COVID. Stay with the clinicians who know the case. Food you already tolerate is a dietitian question, not a search box.",
+  },
+  {
+    kind: "held",
+    re: /\bdetox\b|parasite cleanse|leaky gut|adrenal fatigue|\blose weight\b|\bweight loss\b|fat burner|apple cider vinegar (shot|diet)/,
+    title: "That search is a marketing category",
+    body: "Detoxes, parasite cleanses, leaky gut cures, adrenal fatigue, and vinegar shots for weight are not diagnoses this catalog will feed. If you feel ill, see a clinician. If you want a plainer plate, use the grocery page.",
+  },
+  {
+    kind: "urgent",
+    re: /electrical burn|chemical burn|third.degree|severe burn|burned (my )?face/,
+    title: "This burn is not a kitchen job",
+    body: "Electrical burns, chemical burns, burns on the face, and deep or large burns need urgent care. Do not put butter, oil, or plants on them. Cool water on the way is fine if it does not delay help.",
   },
   {
     kind: "held",
@@ -199,7 +259,7 @@ export function lookup(raw: string): Lookup {
   }))
     .filter((row) => row.score >= 44)
     .sort((a, b) => b.score - a.score)
-    .slice(0, 2);
+    .slice(0, 3);
 
   if (ranked.length === 0 && herbs.length === 0) return { kind: "miss", query: raw.trim() };
 

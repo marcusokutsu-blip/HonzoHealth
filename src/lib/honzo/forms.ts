@@ -7,6 +7,7 @@ export const FORM_FILTERS: { id: FormFilter; label: string }[] = [
   { id: "shake", label: "Shakes" },
   { id: "tincture", label: "Tinctures" },
   { id: "topical", label: "Steam & skin" },
+  { id: "care", label: "Care" },
 ];
 
 const FILTERS = new Set(FORM_FILTERS.map((f) => f.id));
@@ -35,6 +36,8 @@ export function formLabel(form: PrepForm): string {
       return "Bath";
     case "compress":
       return "Compress";
+    case "care":
+      return "Care";
   }
 }
 

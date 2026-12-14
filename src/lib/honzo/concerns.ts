@@ -1,8 +1,19 @@
-import type { Concern } from "./types";
+import type { Concern, ConcernGroup } from "./types";
+
+export const CONCERN_GROUPS: { id: ConcernGroup; label: string }[] = [
+  { id: "breath", label: "Breath and throat" },
+  { id: "belly", label: "Stomach and gut" },
+  { id: "ache", label: "Aches" },
+  { id: "skin", label: "Skin" },
+  { id: "rest", label: "Sleep and nerves" },
+  { id: "mouth", label: "Mouth" },
+  { id: "everyday", label: "First aid and the day" },
+];
 
 export const CONCERNS: Concern[] = [
   {
     id: "sore-throat",
+    group: "breath",
     name: "Scratchy throat",
     aliases: [
       "sore throat",
@@ -22,6 +33,7 @@ export const CONCERNS: Concern[] = [
   },
   {
     id: "stuffy-nose",
+    group: "breath",
     name: "Stuffy nose",
     aliases: [
       "stuffy nose",
@@ -41,6 +53,7 @@ export const CONCERNS: Concern[] = [
   },
   {
     id: "queasy",
+    group: "belly",
     name: "Queasy stomach",
     aliases: [
       "nausea",
@@ -61,6 +74,7 @@ export const CONCERNS: Concern[] = [
   },
   {
     id: "bloating",
+    group: "belly",
     name: "Bloating and gas",
     aliases: [
       "bloating",
@@ -81,6 +95,7 @@ export const CONCERNS: Concern[] = [
   },
   {
     id: "restless-evening",
+    group: "rest",
     name: "Restless evening",
     aliases: [
       "can't sleep",
@@ -99,6 +114,7 @@ export const CONCERNS: Concern[] = [
   },
   {
     id: "tension-head",
+    group: "ache",
     name: "Tension head",
     aliases: [
       "tension headache",
@@ -115,6 +131,7 @@ export const CONCERNS: Concern[] = [
   },
   {
     id: "tickly-cough",
+    group: "breath",
     name: "Tickly cough",
     aliases: [
       "dry cough",
@@ -131,6 +148,7 @@ export const CONCERNS: Concern[] = [
   },
   {
     id: "sore-muscles",
+    group: "ache",
     name: "Sore muscles",
     aliases: [
       "sore muscles",
@@ -148,6 +166,7 @@ export const CONCERNS: Concern[] = [
   },
   {
     id: "keyed-up",
+    group: "rest",
     name: "Keyed up",
     aliases: [
       "nervous",
@@ -157,6 +176,7 @@ export const CONCERNS: Concern[] = [
       "can't unwind",
       "wired",
       "anxious feeling",
+      "anxiety",
       "stress",
     ],
     blurb:
@@ -166,6 +186,7 @@ export const CONCERNS: Concern[] = [
   },
   {
     id: "sluggish",
+    group: "belly",
     name: "Occasional sluggishness",
     aliases: [
       "constipation",
@@ -183,6 +204,7 @@ export const CONCERNS: Concern[] = [
   },
   {
     id: "dry-skin",
+    group: "skin",
     name: "Dry, itchy skin",
     aliases: [
       "dry skin",
@@ -199,6 +221,7 @@ export const CONCERNS: Concern[] = [
   },
   {
     id: "period-cramps",
+    group: "ache",
     name: "Period cramps",
     aliases: [
       "menstrual cramps",
@@ -215,6 +238,7 @@ export const CONCERNS: Concern[] = [
   },
   {
     id: "low-appetite",
+    group: "belly",
     name: "Flat appetite",
     aliases: [
       "low appetite",
@@ -231,6 +255,7 @@ export const CONCERNS: Concern[] = [
   },
   {
     id: "heartburn",
+    group: "belly",
     name: "Heartburn",
     aliases: [
       "heartburn",
@@ -247,6 +272,7 @@ export const CONCERNS: Concern[] = [
   },
   {
     id: "small-scrape",
+    group: "skin",
     name: "Small clean scrape",
     aliases: [
       "minor cut",
@@ -263,6 +289,7 @@ export const CONCERNS: Concern[] = [
   },
   {
     id: "overheated",
+    group: "everyday",
     name: "Feeling overheated",
     aliases: [
       "overheated",
@@ -276,6 +303,262 @@ export const CONCERNS: Concern[] = [
       "Flushed and hot after weather or a spicy meal, when what you need is shade, water, and a tart cool drink.",
     notFor:
       "Confusion, a pounding headache, no sweat in extreme heat, fainting, or a very high temperature can be heat illness. That is emergency care, plus fluids if you are awake and able.",
+  },
+  {
+    id: "postnasal",
+    group: "breath",
+    name: "Post-nasal drip",
+    aliases: ["post nasal", "post-nasal", "mucus in throat", "throat clearing", "drip in throat", "phlegm in throat"],
+    blurb: "Mucus that slides down the throat and makes you clear it. Moisture and salt water help the feeling. They do not treat a sinus infection.",
+    notFor: "One-sided pain, swelling of the face or eye, fever, or blood in the mucus needs a clinician. Asthma and wheeze are not in this catalog.",
+  },
+  {
+    id: "loose-stool",
+    group: "belly",
+    name: "Loose stool",
+    aliases: ["diarrhea", "loose stool", "loose stools", "the runs", "watery stool", "upset stomach diarrhea"],
+    blurb: "A short bout answered with fluid, salt, and plain food. The point is to keep up with losses, not to stop the gut with a herb.",
+    notFor: "Blood, black stool, a high fever, severe pain, or stool that will not let you keep fluids down needs care. Infants are out of this catalog.",
+  },
+  {
+    id: "hiccups",
+    group: "belly",
+    name: "Hiccups",
+    aliases: ["hiccups", "hiccup", "hiccoughs"],
+    blurb: "A spasm of the diaphragm that usually quits. A slow sip is a harmless thing to try.",
+    notFor: "Hiccups that last more than a day or two, or that come with chest pain, vomiting, or trouble swallowing, need a clinician.",
+  },
+  {
+    id: "hangover",
+    group: "belly",
+    name: "Heavy morning after",
+    aliases: ["hangover", "morning after drinking", "drank too much", "after alcohol"],
+    blurb: "Water, food, and sleep after alcohol. Not a detox, and not a reason to drink a 'recovery' tincture.",
+    notFor: "Confusion, repeated vomiting, slow breathing, or someone you cannot wake is an emergency. Alcohol with a calming herb is not a plan.",
+  },
+  {
+    id: "dehydration",
+    group: "everyday",
+    name: "Dry and thirsty",
+    aliases: ["dehydrated", "dehydration", "so thirsty", "dry mouth from heat", "not enough water"],
+    blurb: "Thirst after heat, a workout, or a short stomach bug, answered with fluid and a little salt and sugar when you have been losing both.",
+    notFor: "Confusion, no urine for many hours, vomiting you cannot keep up with, or a child who will not drink needs urgent care. This page is not for infants.",
+  },
+  {
+    id: "canker",
+    group: "mouth",
+    name: "Canker sore",
+    aliases: ["canker", "canker sore", "mouth ulcer", "sore inside mouth", "aphthous"],
+    blurb: "A small sore inside the mouth. Salt water and softer food are the household response. They do not find the cause.",
+    notFor: "A sore that lasts more than two weeks, a patch you cannot explain, trouble swallowing, or many sores with fever needs a clinician. Do not put aspirin or undiluted essential oil on it.",
+  },
+  {
+    id: "toothache",
+    group: "mouth",
+    name: "Toothache, until the dentist",
+    aliases: ["toothache", "tooth pain", "tooth hurts", "molar pain", "dental pain"],
+    blurb: "A bridge until a dentist sees the tooth. Clove on the gum is a brief numbing habit, not a filling.",
+    notFor: "Swelling of the face or eye, fever, trouble swallowing, or pain after a knock to the tooth needs urgent dental or medical care. Do not swallow clove oil.",
+  },
+  {
+    id: "bad-breath",
+    group: "mouth",
+    name: "Stale breath",
+    aliases: ["bad breath", "halitosis", "stale breath", "breath smells", "morning breath"],
+    blurb: "Often a dry mouth, the tongue, or the last meal. Water and a clean tongue come before any herb.",
+    notFor: "Breath that smells fruity, like ammonia, or newly foul with pain, plus gum bleeding that will not stop, needs a clinician. This is not a treatment for gum disease.",
+  },
+  {
+    id: "chapped-lips",
+    group: "skin",
+    name: "Chapped lips",
+    aliases: ["chapped lips", "cracked lips", "dry lips", "lips peeling"],
+    blurb: "Wind and licking. A plain fat on the lip, and stopping the lick, does more than a flavored balm.",
+    notFor: "Cracks that will not close, sores into the mouth corners with a spreading rash, or a new lump on the lip need a clinician.",
+  },
+  {
+    id: "sunburn",
+    group: "skin",
+    name: "Sunburn",
+    aliases: ["sunburn", "sun burn", "burned in the sun", "red from the sun"],
+    blurb: "Red, hot skin after sun. Cool water and a plain gel. No butter, no ice straight on the skin, no 'base tan' next time.",
+    notFor: "Blisters over a large area, sunburn with confusion or vomiting, or a burn on an infant needs care. Skin cancer checks are not a gel.",
+  },
+  {
+    id: "minor-burn",
+    group: "everyday",
+    name: "Small kitchen burn",
+    aliases: ["minor burn", "small burn", "burned my finger", "kitchen burn", "scald", "steam burn"],
+    blurb: "A small scald. Cool running water for a long time is the therapy that actually holds up. Plants come later, if at all.",
+    notFor: "Any burn larger than the palm, on the face, hands joints, or genitals, a chemical or electrical burn, or white or charred skin is urgent care. Do not put butter, toothpaste, or ice on it.",
+  },
+  {
+    id: "insect-bite",
+    group: "skin",
+    name: "Insect bite or sting",
+    aliases: ["bug bite", "insect bite", "mosquito bite", "bee sting", "wasp sting", "itchy bite"],
+    blurb: "A local itch or sting. Cold, and not scratching. Know the difference between a bite and an allergic reaction.",
+    notFor: "Trouble breathing, swelling of the lips or tongue, many stings, a sting in the mouth, or a red streak moving up the limb is urgent. Tick bites with a spreading rash need a clinician, not a poultice.",
+  },
+  {
+    id: "cold-sore",
+    group: "mouth",
+    name: "Cold sore",
+    aliases: ["cold sore", "fever blister", "herpes lip", "lip blister"],
+    blurb: "A blister at the lip edge. A cool, mild leaf compress is comfort. It does not clear the virus.",
+    notFor: "A sore in the eye, a first outbreak with fever, or sores in someone who is pregnant or immunocompromised needs a clinician. Do not use the same cloth on the eye.",
+  },
+  {
+    id: "stye",
+    group: "everyday",
+    name: "Stye",
+    aliases: ["stye", "sty", "bump on eyelid", "eyelid pimple"],
+    blurb: "A tender eyelid bump. Warmth on a clean cloth is the usual first step, with clean hands.",
+    notFor: "Vision changes, a hot swelling of the whole lid, fever, or a bump that is not improving in a few days needs a clinician. Do not pop it. Do not put herbs in the eye.",
+  },
+  {
+    id: "tired-eyes",
+    group: "everyday",
+    name: "Tired eyes",
+    aliases: ["tired eyes", "eye strain", "eyestrain", "dry eyes from screens", "screen eyes", "sore eyes from computer"],
+    blurb: "Eyes that ache after screens. The useful part is looking far away and blinking, not a cucumber cure.",
+    notFor: "Sudden vision loss, pain in the eye, halos, a curtain over the vision, or light that hurts with a headache needs urgent care. Do not put tea, honey, or saliva in the eye.",
+  },
+  {
+    id: "ear-comfort",
+    group: "everyday",
+    name: "Ear discomfort",
+    aliases: ["ear discomfort", "ear feels full", "ear pressure", "itchy ear", "swimmer ear feeling"],
+    blurb: "A full or itchy ear, comforted from the outside. Nothing in this catalog goes in the canal.",
+    notFor: "Fever, drainage, hearing loss, severe pain, or a child pulling at an ear needs a clinician. Ear candles, garlic oil, and hydrogen peroxide are not suggestions here.",
+  },
+  {
+    id: "nosebleed",
+    group: "everyday",
+    name: "Nosebleed",
+    aliases: ["nosebleed", "nose bleed", "bloody nose", "nose bleeding"],
+    blurb: "A common nosebleed. Sit, lean forward, and pinch the soft part. That is the therapy.",
+    notFor: "Bleeding after a head injury, bleeding you cannot stop after 20 minutes of pinching, blood thinners with a bleed that will not settle, or trouble breathing needs urgent care.",
+  },
+  {
+    id: "bruise",
+    group: "skin",
+    name: "Bruise",
+    aliases: ["bruise", "bruised", "black and blue", "contusion"],
+    blurb: "A simple bruise after a knock you can explain. Cold first, then ordinary movement. Not a blood-thinning herb stack.",
+    notFor: "A bruise without a cause, bruises that keep appearing, a bruise with severe pain or a joint that will not work, or a hit to the head needs a clinician.",
+  },
+  {
+    id: "mild-sprain",
+    group: "ache",
+    name: "Mild twist",
+    aliases: ["sprained ankle", "twisted ankle", "mild sprain", "rolled my ankle", "wrist twist"],
+    blurb: "A twist you can still use, carefully. Rest, compression, and elevation for a day or two, then gentle motion.",
+    notFor: "You cannot bear weight, the joint looks deformed, it is numb, or it happened with a snap you still feel — that needs an exam. A 'herbal wrap' does not replace that.",
+  },
+  {
+    id: "low-back",
+    group: "ache",
+    name: "Ordinary low back",
+    aliases: ["low back pain", "lower back", "backache", "back ache", "threw my back", "sore back"],
+    blurb: "A familiar ache after sitting, lifting, or a long day. Heat and a short walk beat a week in bed.",
+    notFor: "Back pain with leg weakness, numbness in the groin, trouble controlling urine or stool, fever, unexplained weight loss, cancer history, or pain after a fall needs urgent care.",
+  },
+  {
+    id: "stiff-neck",
+    group: "ache",
+    name: "Stiff neck",
+    aliases: ["stiff neck", "wry neck", "slept wrong", "neck is stiff", "crick in neck"],
+    blurb: "A crick after sleep or a desk. Gentle heat and movement. Fever changes the meaning completely.",
+    notFor: "A stiff neck with fever, headache, confusion, rash, or a neck you cannot move after an injury is an emergency. Do not crack it.",
+  },
+  {
+    id: "muscle-cramp",
+    group: "ache",
+    name: "Muscle cramp",
+    aliases: ["charley horse", "charlie horse", "leg cramp", "calf cramp", "muscle cramp", "foot cramp"],
+    blurb: "A sudden tight muscle. Stretch it. If you have been sweating hard, fluid and salt are the kitchen half.",
+    notFor: "Cramps with swelling and heat in one calf, chest pain, or cramps that are new on a water pill need a clinician. Quinine is not a home remedy here.",
+  },
+  {
+    id: "hemorrhoid",
+    group: "belly",
+    name: "Hemorrhoid comfort",
+    aliases: ["hemorrhoid", "hemorrhoids", "piles", "itchy bottom", "rectal itch"],
+    blurb: "Itch or a small swell you already know. A warm sit-bath and softer stool. Not a diagnosis of every rectal symptom.",
+    notFor: "Bleeding you have not had checked, black stool, a new lump, severe pain, or fever needs a clinician. Do not put essential oils on broken anal skin.",
+  },
+  {
+    id: "athletes-foot",
+    group: "skin",
+    name: "Athlete's foot",
+    aliases: ["athletes foot", "athlete's foot", "itchy feet", "foot fungus", "peeling between toes"],
+    blurb: "Itch between the toes. Dryness and clean socks do more than a soak. Medicated creams work better than vinegar, and this page will say so.",
+    notFor: "If you have diabetes or poor circulation, do not soak or self-treat a foot. Spreading redness, pus, or cracks that will not close need a clinician.",
+  },
+  {
+    id: "dandruff",
+    group: "skin",
+    name: "Flaky scalp",
+    aliases: ["dandruff", "flaky scalp", "itchy scalp", "scalp flakes"],
+    blurb: "Common flakes. A medicated shampoo is the thing with evidence. A mild rinse is only a comfort beside that, not a substitute.",
+    notFor: "A painful scalp, hair falling out in patches, or thick yellow crusts needs a clinician. Do not put undiluted essential oil on the scalp.",
+  },
+  {
+    id: "mild-acne",
+    group: "skin",
+    name: "Spotty skin",
+    aliases: ["acne", "pimple", "zit", "breakout", "spotty skin", "mild acne"],
+    blurb: "Ordinary spots. Gentle washing and, if you want a plant, a diluted tea-tree spot. Toothpaste on a pimple is a myth that irritates.",
+    notFor: "Cystic, scarring, or sudden severe acne needs a clinician, especially if you might be pregnant. Do not swallow tea tree. Do not scrub until you bleed.",
+  },
+  {
+    id: "cracked-heels",
+    group: "skin",
+    name: "Cracked heels",
+    aliases: ["cracked heels", "dry heels", "heel fissure", "feet cracking"],
+    blurb: "Thick dry skin at the heel. A plain oil after washing, and a file used gently. Not a foot project if circulation is poor.",
+    notFor: "Diabetes, numbness, or a wound on the foot means a clinician, not a soak. Deep cracks that bleed or look infected need care.",
+  },
+  {
+    id: "poison-plant",
+    group: "skin",
+    name: "Poison ivy or oak",
+    aliases: ["poison ivy", "poison oak", "poison sumac", "itchy rash from plants", "urushiol"],
+    blurb: "Wash the oil off, then cool the itch. Oats in a bath can calm intact skin. They do not 'detox' the rash.",
+    notFor: "Swelling of the face or genitals, trouble breathing, a rash over most of the body, or pus and fever needs care. Never burn these plants.",
+  },
+  {
+    id: "foot-ache",
+    group: "ache",
+    name: "Tired feet",
+    aliases: ["tired feet", "sore feet", "foot ache", "plantar", "heel pain after standing", "aching feet"],
+    blurb: "Feet that ache after standing. A roll under the arch and a stretch. This does not treat a stress fracture or neuropathy.",
+    notFor: "Pain after a twist, numbness, a hot swollen foot, or any foot problem if you have diabetes needs a clinician, not a bottle roll.",
+  },
+  {
+    id: "snore",
+    group: "rest",
+    name: "Simple snoring",
+    aliases: ["snoring", "i snore", "snore", "side sleeping"],
+    blurb: "Snoring without gasping. Side-sleeping and less alcohol late are the levers this catalog will touch.",
+    notFor: "Witnessed pauses, gasping, morning headaches, or severe daytime sleepiness can be sleep apnea. That needs a clinician, not a nasal strip from a tea page.",
+  },
+  {
+    id: "pms-bloat",
+    group: "ache",
+    name: "Premenstrual bloating",
+    aliases: ["pms", "pms bloating", "period bloating", "before my period", "premenstrual"],
+    blurb: "A heavy, salty feeling in the days before a period you already recognize. Less salt at dinner, a fennel cup. Not a hormone treatment.",
+    notFor: "Mood symptoms that flatten you, pain that is new, or any chance of pregnancy means a clinician. This is not a treatment for PMDD or endometriosis.",
+  },
+  {
+    id: "jetlag",
+    group: "rest",
+    name: "Thrown-off clock",
+    aliases: ["jet lag", "jetlag", "time zone", "can't sleep after a flight", "shifted schedule"],
+    blurb: "A clock that moved. Light in the morning and a consistent bedtime do the work. This page does not dose melatonin.",
+    notFor: "If the trip came with chest pain, a swollen leg, or trouble breathing, that is medical care, not jet lag.",
   },
 ];
 

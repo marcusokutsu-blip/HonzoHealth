@@ -1,6 +1,7 @@
 import type { Herb } from "./types";
+import { MORE_HERBS } from "./herbs-more";
 
-export const HERBS: Herb[] = [
+const HERB_LIST: Herb[] = [
   {
     id: "ginger",
     name: "Ginger",
@@ -667,6 +668,8 @@ export const HERBS: Herb[] = [
     cautions: ["Calories are still calories. Drinking oil is not a HonzoHealth suggestion."],
   },
 ];
+
+export const HERBS: Herb[] = [...HERB_LIST, ...MORE_HERBS];
 
 export function herbById(id: string): Herb | undefined {
   return HERBS.find((h) => h.id === id);

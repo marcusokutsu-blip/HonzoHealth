@@ -37,6 +37,11 @@ function RemedyPage() {
           {formLabel(remedy.form).toUpperCase()} · {tradition.name.toUpperCase()} · {remedy.minutes.toUpperCase()}
         </p>
         <h1 className="font-display text-5xl leading-tight text-gold">{remedy.title}</h1>
+        {remedy.pattern ? (
+          <p className="text-sm leading-relaxed text-gold">
+            {remedy.pattern}. Pattern words are a sorting habit from food therapy. They are not a diagnosis and not a prescription.
+          </p>
+        ) : null}
         <p className="text-lg leading-relaxed text-fg">{remedy.summary}</p>
         <p className="leading-relaxed text-muted">{remedy.helps}</p>
         {remedy.form === "tincture" ? (
@@ -52,6 +57,7 @@ function RemedyPage() {
             ))}
           </ol>
         </section>
+        {remedy.herbs.length > 0 ? (
         <section className="flex flex-col gap-3">
           <h2 className="font-display text-3xl text-gold">What is in it</h2>
           {remedy.herbs.map((item) => {
@@ -76,6 +82,7 @@ function RemedyPage() {
             );
           })}
         </section>
+        ) : null}
         <section>
           <h2 className="font-display text-3xl text-gold">Limits</h2>
           <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-fg">

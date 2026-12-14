@@ -1,11 +1,11 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import type { ReactNode } from "react";
-import { CONCERNS } from "@/lib/honzo/concerns";
+import { CONCERNS, CONCERN_GROUPS } from "@/lib/honzo/concerns";
 import { FORM_FILTERS, formLabel, isFormFilter, matchesFilter } from "@/lib/honzo/forms";
 import { HERBS } from "@/lib/honzo/herbs";
 import { lookup } from "@/lib/honzo/lookup";
 import { REMEDIES } from "@/lib/honzo/remedies";
-import { TRADITIONS, traditionById } from "@/lib/honzo/traditions";
+import { traditionById } from "@/lib/honzo/traditions";
 import type { FormFilter, Remedy } from "@/lib/honzo/types";
 import { Disclaimer, Seam, Shell, btnPrimary } from "@/components/honzo/shell";
 
@@ -30,7 +30,7 @@ function Home() {
           <p className="text-xs tracking-widest text-cyan">HOUSEHOLD FIELD GUIDE</p>
           <h1 className="font-display text-5xl leading-tight text-gold">What feels off?</h1>
           <p className="max-w-xl text-base leading-relaxed text-muted">
-            Name an ordinary discomfort. HonzoHealth answers with teas, food, shakes, steams, and — where it is honest — tinctures that carry no dose. {HERBS.length} pantry entries, {REMEDIES.length} preparations, {TRADITIONS.length} traditions.
+            Name an ordinary discomfort. HonzoHealth answers with a kitchen pattern — wind-cold, dryness, damp, heat on the skin — and then only the part a trial or a first-aid sheet will stand behind. Teas, food, care, and undosed tinctures. {HERBS.length} pantry entries, {REMEDIES.length} preparations.
           </p>
         </header>
         <SearchForm initial={q} form={form} />
@@ -103,10 +103,11 @@ function SearchForm({ initial, form }: { initial: string; form: FormFilter }) {
 
 function EmptyState() {
   return (
-    <div className="grid gap-3 sm:grid-cols-3">
+    <div className="grid gap-3 sm:grid-cols-2">
       {[
-        ["Tea", "A covered cup. Ginger, chamomile, spice water."],
-        ["Food & shakes", "Broth, oats, lassi, a small berry blend."],
+        ["Tea", "A covered cup. Ginger, chamomile, a salt gargle's cousin."],
+        ["Food", "Broth, rice, kiwi, a smaller dinner."],
+        ["Care", "Heat, salt water, a longer exhale, twenty minutes of cool water."],
         ["Tincture", "Named, adult, alcoholic — and never dosed here."],
       ].map(([title, copy]) => (
         <article key={title} className="rounded-2xl border border-line bg-surface p-4">
@@ -140,18 +141,27 @@ function ConcernChips({ form }: { form: FormFilter }) {
     <div className="flex flex-col gap-3">
       <Seam />
       <h2 className="font-display text-3xl text-gold">Or start from a common one</h2>
-      <div className="flex flex-wrap gap-2">
-        {CONCERNS.map((concern) => (
-          <Link
-            key={concern.id}
-            to="/"
-            search={{ q: concern.aliases[0] ?? concern.name, form }}
-            className="inline-flex min-h-11 items-center rounded-full border border-line bg-raise px-4 text-sm text-fg no-underline hover:border-gold"
-          >
-            {concern.name}
-          </Link>
-        ))}
-      </div>
+      {CONCERN_GROUPS.map((group) => {
+        const items = CONCERNS.filter((concern) => concern.group === group.id);
+        if (items.length === 0) return null;
+        return (
+          <div key={group.id} className="flex flex-col gap-2">
+            <h3 className="text-xs tracking-widest text-cyan">{group.label.toUpperCase()}</h3>
+            <div className="flex flex-wrap gap-2">
+              {items.map((concern) => (
+                <Link
+                  key={concern.id}
+                  to="/"
+                  search={{ q: concern.aliases[0] ?? concern.name, form }}
+                  className="inline-flex min-h-11 items-center rounded-full border border-line bg-raise px-4 text-sm text-fg no-underline hover:border-gold"
+                >
+                  {concern.name}
+                </Link>
+              ))}
+            </div>
+          </div>
+        );
+      })}
     </div>
   );
 }
@@ -237,6 +247,7 @@ function RemedyCard({ remedy }: { remedy: Remedy }) {
         {formLabel(remedy.form).toUpperCase()} · {tradition.name.toUpperCase()}
       </p>
       <h3 className="mt-2 font-display text-3xl text-gold">{remedy.title}</h3>
+      {remedy.pattern ? <p className="mt-2 text-xs tracking-wide text-gold">{remedy.pattern}</p> : null}
       <p className="mt-2 leading-relaxed text-fg">{remedy.summary}</p>
       <p className="mt-2 text-sm leading-relaxed text-muted">{remedy.helps}</p>
       {remedy.badges.length > 0 ? (

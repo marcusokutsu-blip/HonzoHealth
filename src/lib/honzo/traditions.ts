@@ -6,7 +6,7 @@ export const TRADITIONS: Tradition[] = [
     name: "East Asian kitchen",
     place: "Chinese food therapy, Japanese pantry, Korean home cooking",
     blurb:
-      "Food-scale ginger, scallion, chrysanthemum, and jujube-style teas. Not Kampo or TCM prescriptions, which are practitioner formulas.",
+      "Food-scale ginger, scallion, chrysanthemum, and warm broths. Pattern words in HonzoHealth — wind-cold, dryness, damp — sort the kitchen. They are not a TCM or Kampo prescription.",
   },
   {
     id: "ayurveda",

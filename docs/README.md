@@ -1,8 +1,8 @@
 # HonzoHealth docs
 
-- [Boundaries](boundaries.md) — forms, conditions, who it is not for, what was left out
-- [Catalog](catalog.md) — discomforts, preparations, pantry, how to add an entry
-- [Grocery](grocery.md) — aims, flags, and how search hands off
-- [Architecture](architecture.md) — files, screens, and what this repository does not include
+The TypeScript in `src/lib/honzo` is the source of truth. These pages explain the rules. Counts move when the catalog moves: 48 discomforts, 110 preparations, 59 pantry entries.
 
-Author: Marcus Scott Okutsu · Fresno, California
+- [Boundaries](boundaries.md)
+- [Catalog](catalog.md)
+- [Grocery](grocery.md)
+- [Architecture](architecture.md)

@@ -1,8 +1,9 @@
 import type { Remedy } from "./types";
 import { herbById } from "./herbs";
 import { concernById } from "./concerns";
+import { MORE_REMEDIES } from "./remedies-more";
 
-export const REMEDIES: Remedy[] = [
+const REMEDY_LIST: Remedy[] = [
   {
     id: "ginger-honey-lemon",
     title: "Ginger, lemon, and honey sip",
@@ -688,7 +689,7 @@ export const REMEDIES: Remedy[] = [
     title: "Fennel seed cup",
     tradition: "ayurveda",
     form: "tea",
-    concerns: ["period-cramps", "bloating"],
+    concerns: ["period-cramps", "bloating", "pms-bloat"],
     minutes: "8 min",
     summary: "A sweet seed tea for familiar cramps or post-meal gas.",
     helps: "Anethole-scented water people already drink at the end of Indian meals and as a cramp cup.",
@@ -707,7 +708,7 @@ export const REMEDIES: Remedy[] = [
     title: "Oat bath",
     tradition: "european",
     form: "bath",
-    concerns: ["dry-skin"],
+    concerns: ["dry-skin", "poison-plant", "sunburn"],
     minutes: "20 min",
     summary: "Milled oats in a cloth, swished through a lukewarm bath.",
     helps: "A long-used soak for dry, itchy, intact skin. The water should be cool-warm, not hot — hot water itches more later.",
@@ -745,7 +746,7 @@ export const REMEDIES: Remedy[] = [
     title: "Inner aloe gel",
     tradition: "global",
     form: "compress",
-    concerns: ["dry-skin"],
+    concerns: ["dry-skin", "sunburn"],
     minutes: "10 min",
     summary: "Clear inner gel on dry skin. The yellow latex is thrown away.",
     helps: "A cooling gel for intact sun-worn or dry skin. Not a wound sealant and not a laxative.",
@@ -843,6 +844,8 @@ export const REMEDIES: Remedy[] = [
     note: "European folk apothecary. Concentration is exactly why this page has more warnings than the tea.",
   },
 ];
+
+export const REMEDIES: Remedy[] = [...REMEDY_LIST, ...MORE_REMEDIES];
 
 export function remedyById(id: string): Remedy | undefined {
   return REMEDIES.find((r) => r.id === id);
