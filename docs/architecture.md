@@ -1,15 +1,19 @@
 # Architecture
 
-HonzoHealth is a static catalog with two front doors.
+HonzoHealth is a static catalog. Lookup refuses or redirects before it scores. Care is its own form: salt water, heat, cool running water, P6 pressure, voice rest.
 
 ```
-search text ── lookup.ts ── hit | miss | vague | held | urgent | redirect
+search text ── lookup.ts ── urgent | held | redirect | hit | miss
                               │
-                              ├── concerns.ts + remedies.ts + herbs.ts
+                              ├── concerns.ts + remedies.ts + remedies-more.ts
                               └── redirect ── grocery aim
 
 grocery text + aim ── grocery.ts ── cart, shake, tea, food, tincture
 ```
+
+Fever with a stiff neck is urgent. Fever alone, urinary burning, yeast, pink eye, ear oil, apnea, cancer, COVID, detox, and weight-loss shots are holds. Arthritis, diabetes, gout, and blood pressure redirect to grocery. A diabetic or numb foot is a hold, and that rule sits above the diabetes redirect.
+
+Search returns up to three discomforts. The home page groups them. Pattern text on a card is a sorting habit, not a diagnosis.
 
 ## Files
 
